@@ -5,3 +5,5 @@ Website
 
 Paper
 ===
+
+* [Deep contextualized word representations](https://arxiv.org/abs/1802.05365): The original idea of ELMo.
